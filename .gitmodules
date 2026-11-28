@@ -1,0 +1,3 @@
+[submodule "virtual_camera"]
+	path = virtual_camera
+	url = git@github.com:apkmannava/virtual_camera.git
