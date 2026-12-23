@@ -67,3 +67,7 @@ build/
 .cache/
 *.raw
 *.part
+
+# Local validation archives and large tarballs
+virtual_camera_archive_*/
+*.tar.gz
