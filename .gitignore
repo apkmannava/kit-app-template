@@ -42,3 +42,28 @@ deps/**/user.toml
 
 # Wiki folder (local documentation)
 wiki/
+
+# Python environments, bytecode and tool caches.
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor and OS clutter.
+.vscode/settings.json
+*.swp
+*~
+
+# Logs, temporary files and local data.
+*.log
+*.tmp
+*.bak
+
+# Generated C++ builds and RTX/SDK caches.
+build/
+.cache/
+*.raw
+*.part
